@@ -16,8 +16,7 @@ api.interceptors.request.use(
     const isPublicAuthRoute =
       url.includes("/auth/login") ||
       url.includes("/auth/register") ||
-      url.includes("/auth/refresh") ||
-      url.includes("/auth/logout");
+      url.includes("/auth/refresh");
 
     if (!accessToken && !isPublicAuthRoute) {
       toast.error("Please log in to use this feature");
