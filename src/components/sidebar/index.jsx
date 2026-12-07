@@ -25,7 +25,7 @@ const Sidebar = ({
     logout();
     toast.success("Logged out successfully");
     setLogoutModalOpen(false);
-    window.location.reload();
+    onNavigate?.();
   };
 
   const filterditems = sidebarItems.filter((item) => {

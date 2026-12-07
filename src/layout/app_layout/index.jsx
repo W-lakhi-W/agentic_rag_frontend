@@ -96,7 +96,12 @@ const AppLayout = () => {
   };
 
   useEffect(() => {
-    if (!isAuthenticated) return;
+    if (!isAuthenticated) {
+      setChats([]);
+      setMessages([]);
+      setSelectedChat(null);
+      return;
+    }
 
     fetchChats();
   }, [isAuthenticated]);
